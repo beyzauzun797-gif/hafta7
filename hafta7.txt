@@ -1,0 +1,13 @@
+SELECT        product_id
+FROM           production.stocks
+WHERE        (quantity > 14)
+
+
+
+select quantity from production.stocks where quantity > 14 = σ quantity > 14 (stocks)
+
+σ(DNO=4 ^MAAŞ>2000)V(DNO=5 ^ MAAŞ>1500) (ÇALIŞAN)
+
+select product_id, quantity from production.stocks = π product_id, quantity (stocks)
+
+select product_id from production.stocks where quantity > 14 = π product_id (σ quantity > 14 
